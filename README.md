@@ -333,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3718-smallest-missing-multiple-of-k](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/3759-count-elements-with-at-least-k-greater-values) |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [4054-count-shadow-pairs-i](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/4054-count-shadow-pairs-i) |
 ## Dynamic Programming
 |  |
@@ -414,6 +415,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2843-count-symmetric-integers](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/2843-count-symmetric-integers) |
 | [2951-find-the-peaks](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/2951-find-the-peaks) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/3345-smallest-divisible-digit-product-i) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Sorting
 |  |
 | ------- |
