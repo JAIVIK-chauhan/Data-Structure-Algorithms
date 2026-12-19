@@ -335,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/3759-count-elements-with-at-least-k-greater-values) |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
@@ -345,6 +346,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/0198-house-robber) |
 | [0877-stone-game](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/0877-stone-game) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Game Theory
 |  |
 | ------- |
