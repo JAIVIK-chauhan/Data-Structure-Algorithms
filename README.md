@@ -184,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1763-longest-nice-substring](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/1763-longest-nice-substring) |
 | [2032-two-out-of-three](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/2032-two-out-of-three) |
 | [2206-divide-array-into-equal-pairs](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/2206-divide-array-into-equal-pairs) |
+| [2295-replace-elements-in-an-array](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/2295-replace-elements-in-an-array) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [2395-find-subarrays-with-equal-sum](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/2395-find-subarrays-with-equal-sum) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/3005-count-elements-with-maximum-frequency) |
@@ -327,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2206-divide-array-into-equal-pairs](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/2206-divide-array-into-equal-pairs) |
 | [2210-count-hills-and-valleys-in-an-array](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/2210-count-hills-and-valleys-in-an-array) |
+| [2295-replace-elements-in-an-array](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/2295-replace-elements-in-an-array) |
 | [2317-maximum-xor-after-operations](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/2317-maximum-xor-after-operations) |
 | [2395-find-subarrays-with-equal-sum](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/2395-find-subarrays-with-equal-sum) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
@@ -407,6 +409,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/0412-fizz-buzz) |
+| [2295-replace-elements-in-an-array](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/2295-replace-elements-in-an-array) |
 | [3271-hash-divided-string](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/3271-hash-divided-string) |
 ## Two Pointers
 |  |
