@@ -225,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/0007-reverse-integer) |
 | [0050-powx-n](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/0050-powx-n) |
+| [0062-unique-paths](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/0062-unique-paths) |
 | [0231-power-of-two](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/0263-ugly-number) |
 | [0326-power-of-three](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/0326-power-of-three) |
@@ -354,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/0062-unique-paths) |
 | [0198-house-robber](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/0198-house-robber) |
 | [0877-stone-game](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/0877-stone-game) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -557,4 +559,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1122-relative-sort-array](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/1122-relative-sort-array) |
 | [1859-sorting-the-sentence](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/1859-sorting-the-sentence) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
