@@ -280,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1221-split-a-string-in-balanced-strings](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1386-cinema-seat-allocation](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/1386-cinema-seat-allocation) |
 | [1710-maximum-units-on-a-truck](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/1710-maximum-units-on-a-truck) |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -335,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2317-maximum-xor-after-operations](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/2317-maximum-xor-after-operations) |
 | [2395-find-subarrays-with-equal-sum](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/2395-find-subarrays-with-equal-sum) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 | [2951-find-the-peaks](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/2951-find-the-peaks) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/3005-count-elements-with-maximum-frequency) |
@@ -442,6 +444,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1710-maximum-units-on-a-truck](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/1710-maximum-units-on-a-truck) |
 | [1859-sorting-the-sentence](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/1859-sorting-the-sentence) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2785-sort-vowels-in-a-string](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/2785-sort-vowels-in-a-string) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/3759-count-elements-with-at-least-k-greater-values) |
