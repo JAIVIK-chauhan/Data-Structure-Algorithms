@@ -309,6 +309,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/0001-two-sum) |
 | [0063-unique-paths-ii](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/0064-minimum-path-sum) |
 | [0128-longest-consecutive-sequence](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/0128-longest-consecutive-sequence) |
 | [0162-find-peak-element](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -362,6 +363,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0062-unique-paths](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/0064-minimum-path-sum) |
 | [0198-house-robber](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/0198-house-robber) |
 | [0377-combination-sum-iv](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/0377-combination-sum-iv) |
 | [0877-stone-game](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/0877-stone-game) |
@@ -510,6 +512,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0063-unique-paths-ii](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/0064-minimum-path-sum) |
 | [0200-number-of-islands](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/0200-number-of-islands) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/2125-number-of-laser-beams-in-a-bank) |
 ## Design
