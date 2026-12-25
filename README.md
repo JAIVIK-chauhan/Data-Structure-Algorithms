@@ -229,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/0062-unique-paths) |
 | [0231-power-of-two](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/0263-ugly-number) |
+| [0319-bulb-switcher](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/0342-power-of-four) |
 | [0412-fizz-buzz](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/0412-fizz-buzz) |
@@ -574,4 +575,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/0062-unique-paths) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/JAIVIK-chauhan/Data-Structure-Algorithms/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
